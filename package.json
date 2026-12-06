@@ -1,9 +1,0 @@
-{
-  "name": "gur-patali-ecommerce",
-  "version": "1.0.0",
-  "private": true,
-  "description": "বাংলা গুড় ও পাটালি ই-কমার্স ল্যান্ডিং পেজ",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
